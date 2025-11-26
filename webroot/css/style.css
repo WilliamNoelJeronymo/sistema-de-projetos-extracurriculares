@@ -1,0 +1,259 @@
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 24px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #4CAF50;
+}
+
+input:checked + .slider:before {
+    transform: translateX(22px);
+}
+
+.texto-menor {
+    font-size: .9rem;
+}
+
+.project-banner {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-top-left-radius: 0.35rem;
+    border-top-right-radius: 0.35rem;
+    border-bottom-right-radius: 0.35rem;
+    border-bottom-left-radius: 0.35rem;
+}
+
+.text-confirmado-bg-green {
+    background-color: rgb(220, 252, 231, .7);
+    border: 1px solid rgb(220, 252, 231);
+    border-radius: 999px;
+    color: rgb(22, 101, 52);
+    padding: 6px 15px;
+    font-weight: 600;
+    font-size: .75rem;
+    line-height: 1rem;
+}
+
+.text-concluido-bg-grey {
+    border: 1px solid rgb(209 213 219);
+    border-radius: 999px;
+    color: rgb(75, 85, 99);
+    padding: 6px 15px;
+    font-weight: 600;
+    font-size: .75rem;
+    line-height: 1rem;
+}
+
+.text-concluido-bg-orange {
+    background-color: rgba(254, 249, 195, .7);
+    border: 1px solid rgb(254, 249, 195);
+    border-radius: 999px;
+    color: rgb(133, 77, 14);
+    padding: 6px 15px;
+    font-weight: 600;
+    font-size: .75rem;
+    line-height: 1rem;
+}
+
+.text-categorias-bg-grey {
+    border: 1px solid rgb(209 213 219);
+    border-radius: 999px;
+    color: rgb(0, 114, 188);
+    padding: 6px 15px;
+    font-weight: 600;
+    font-size: .75rem;
+    line-height: 1rem;
+}
+
+.text-info-projetos {
+    font-size: .9rem;
+    font-weight: normal;
+}
+
+.icone-fixo {
+    display: inline-block;
+    width: 24px; /* ou 30px, dependendo do ícone */
+    text-align: center;
+}
+
+.bg-light-rounded {
+    background-color: #f8f9fa !important;
+    border-radius: 10px;
+}
+
+.header-public {
+    /*    background: #FFFFFF;
+        background: linear-gradient(90deg, rgba(255, 255, 255, 1) 13%, rgba(2, 179, 249, 1) 70%, rgba(1, 115, 188, 1) 100%);*/
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.header-public a {
+    text-decoration: none !important;
+    color: black !important;
+}
+
+.header-public a:hover {
+    color: rgb(0, 170, 255) !important;
+}
+
+.bg-gradient-faeterj {
+    background: #02B3F9;
+    background: linear-gradient(90deg, rgba(2, 179, 249, 1) 58%, rgba(1, 115, 188, 1) 100%);
+}
+
+.numeros-home {
+    background-color: rgba(255, 255, 255, .5);
+    border-radius: 50%;
+}
+
+.btn-home {
+    border-radius: 5px;
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-home {
+    border-radius: 5px;
+    border: 1px solid white;
+    color: #0072BC;
+    font-weight: 600;
+    background-color: white;
+    transition: ease-in-out .3s;
+}
+
+.btn-home:hover {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+}
+
+.texto-azul-claro {
+    color: rgb(0, 170, 255)
+}
+
+.btn-projeto-home {
+    width: 100%;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid rgb(0, 170, 255);
+    color: #0072BC;
+    font-weight: 600;
+    transition: ease-in-out .3s;
+    margin-top: auto;
+}
+
+.btn-projeto-home:hover {
+    background-color: #0072BC;
+    border: 1px solid rgb(0, 170, 255);
+    color: white;
+    font-weight: 600;
+    transition: ease-in-out .3s;
+}
+
+.card-projetos {
+    min-height: 580px;
+}
+/* Container principal para centralizar e remover margens padrão */
+.pagination {
+    margin-top: 0;
+    margin-bottom: 0;
+    /* Adiciona um pequeno espaçamento entre os itens, se necessário */
+    gap: 5px;
+}
+
+/* Estilo para todos os links da paginação (incluindo números e ícones) */
+.pagination .page-link {
+    /* Cor do texto: Azul escuro para contraste */
+    color: #007bff;
+    /* Remove a borda padrão do Bootstrap */
+    border: none;
+    /* Remove o raio de borda grande - usaremos o page-link-pill */
+    border-radius: 0;
+    /* Transição suave para hover */
+    transition: background-color 0.2s, color 0.2s;
+    /* Tamanho do texto */
+    font-size: 1rem;
+    /* Padding para os links */
+    padding: 0.5rem 0.75rem;
+}
+
+/* Classe customizada para o estilo "pílula" */
+.pagination .page-link-pill {
+    /* Borda totalmente arredondada para o estilo "pílula" */
+    border-radius: 50px !important;
+}
+
+
+/* Estado Hover para todos os links */
+.pagination .page-link-pill:hover,
+    /* Foco para acessibilidade */
+.pagination .page-link-pill:focus {
+    /* Cor de fundo com uma opacidade do azul primário (ou o azul principal do seu tema) */
+    background-color: rgba(0, 123, 255, 0.1);
+    /* Cor do texto */
+    color: #007bff;
+    /* Mantém a sombra de foco padrão do Bootstrap se não for removida globalmente */
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+}
+
+/* Estilo para a página ATIVA */
+.pagination .page-item.active .page-link {
+    /* O uso de bg-primary no HTML já deve cuidar disso, mas garante o estilo. */
+    background-color: #007bff !important;
+    border-color: #007bff !important;
+    color: #fff !important;
+    /* Remove a sombra que o Bootstrap pode adicionar ao link ativo */
+    box-shadow: none;
+}
+
+/* Estilo para links desabilitados */
+.pagination .page-item.disabled .page-link {
+    color: #adb5bd; /* Um cinza mais suave */
+    background-color: transparent;
+    cursor: not-allowed;
+}
+
+/* Remove o hover do item desabilitado */
+.pagination .page-item.disabled .page-link:hover {
+    background-color: transparent;
+}
+
